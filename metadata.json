@@ -1,0 +1,7 @@
+{
+  "name": "LifeFlow Productivity",
+  "description": "A comprehensive, modern productivity application combining daily planning, habit tracking, goal setting, study management, and periodic reviews with integrated Gemini AI intelligence and voice interactions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
